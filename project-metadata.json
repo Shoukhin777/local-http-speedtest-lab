@@ -1,0 +1,57 @@
+{
+  "schema_version": "1.0",
+  "name": "local-http-speedtest-lab",
+  "title": "Local HTTP Speedtest Lab",
+  "summary": "Run bounded HTTP download and upload measurements on a loopback-only server with a parallel-stream Python client.",
+  "collection": "UnlimitedBD Labs",
+  "attribution": "Created and owned by Shoukhin.",
+  "license": "MIT",
+  "language": "Python",
+  "runtime": "Python 3.10+",
+  "dependencies": "Python standard library",
+  "interface": {
+    "kind": "cli",
+    "example": "python tool.py serve --port 8765\n# In a second terminal:\npython tool.py measure --port 8765 --mode download --bytes 1048576 --streams 4",
+    "inputs": "Loopback server port, upload or download mode, bytes per stream and number of streams.",
+    "outputs": "Validated bytes transferred, elapsed wall-clock time and aggregate application-payload throughput.",
+    "documentation": "README.md",
+    "limitations": "Loopback-only laboratory, not an Internet or multi-WAN benchmark. No public listener, browser UI, TLS or authentication. Measurements include HTTP and local processing overhead. Limit 8 streams per test and 8 MiB per request."
+  },
+  "source_files": [
+    "tool.py"
+  ],
+  "test_files": [
+    "test_tool.py"
+  ],
+  "test_command": "python -m unittest -v",
+  "topics": [
+    "speedtest",
+    "http",
+    "network-performance",
+    "bandwidth",
+    "benchmark",
+    "python",
+    "unlimitedbd-labs",
+    "open-source",
+    "automation",
+    "offline-tools"
+  ],
+  "hashtags": [
+    "#Speedtest",
+    "#Http",
+    "#NetworkPerformance",
+    "#Bandwidth",
+    "#Benchmark",
+    "#Python",
+    "#UnlimitedbdLabs",
+    "#OpenSource",
+    "#Automation",
+    "#OfflineTools"
+  ],
+  "discovery_text": "Run bounded HTTP download and upload measurements on a loopback-only server with a parallel-stream Python client. Inputs: Loopback server port, upload or download mode, bytes per stream and number of streams. Outputs: Validated bytes transferred, elapsed wall-clock time and aggregate application-payload throughput. Limits: Loopback-only laboratory, not an Internet or multi-WAN benchmark. No public listener, browser UI, TLS or authentication. Measurements include HTTP and local processing overhead. Limit 8 streams per test and 8 MiB per request.",
+  "docs": {
+    "readme": "README.md",
+    "llms": "llms.txt"
+  },
+  "metadata_format": "UnlimitedBD Labs custom discovery metadata; not an execution authorization or standardized tool schema"
+}
